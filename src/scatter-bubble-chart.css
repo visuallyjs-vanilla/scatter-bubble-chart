@@ -1,0 +1,58 @@
+
+:root {
+    --vjs-chart-text-main: #111827;      /* Gray 900 */
+    --vjs-chart-text-muted: #4B5563;    /* Gray 600 */
+    --vjs-chart-bg-main: #F9FAFB;       /* Gray 50 */
+    --vjs-chart-border-color: #E5E7EB;  /* Gray 200 */
+    --vjs-chart-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --vjs-chart-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.vjs-chart-example-container {
+    height: 500px;
+    background-color: white;
+}
+
+.vjs-scatter-bubble-chart {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    background-color: var(--vjs-chart-bg-main);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.vjs-chart-example-comments {
+    padding: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--vjs-chart-text-muted);
+    border-top: 1px solid var(--vjs-chart-border-color);
+    background-color: #ffffff;
+}
+
+.vjs-chart-example-title {
+    font-weight: 600;
+    text-align: left;
+    font-size: 1.125rem;
+    padding: 1.25rem 1.5rem;
+    background-color: #ffffff;
+    color: var(--vjs-chart-text-main);
+    border-bottom: 1px solid var(--vjs-chart-border-color);
+}
+
+.vjs-chart-example {
+    margin: 0;
+    background-color: white;
+    border: 1px solid var(--vjs-chart-border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--vjs-chart-shadow-sm);
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.vjs-chart-example:hover {
+    box-shadow: var(--vjs-chart-shadow-md);
+}
+
+body{margin:0} .code-backdrop{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;z-index:1000}.code-dialog{position:relative;background:white;border:1px solid #ddd;border-radius:8px;padding:30px 20px 20px;width:80%;max-width:800px;max-height:80vh;overflow:auto;color:#333;box-shadow:0 10px 40px #0003}.code-dialog h3{color:#06c;border-bottom:1px solid #eee;padding-bottom:10px}.code-dialog pre{font:13px/1.5 monospace;margin:0}.close-code{position:absolute;right:10px;top:5px;border:0;background:none;font-size:24px}.copy-code{position:absolute;right:40px;top:10px}.code-key{color:#a31515;font-weight:bold}.code-string{color:#0451a5}.code-number{color:#098658}.code-boolean{color:#00f}button{cursor:pointer}
